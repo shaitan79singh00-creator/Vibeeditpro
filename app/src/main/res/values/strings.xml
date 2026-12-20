@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">CineForge</string>
+    <string name="studio_tagline">CINEMATIC VIDEO STUDIO</string>
+    <string name="home_hero_title">Create Without Limits</string>
+    <string name="home_hero_subtitle">Trim, boost voice, apply 16+ cinema filters, effects, transitions &amp; custom logo watermarks.</string>
+    <string name="action_import_video">Import Video</string>
+    <string name="action_try_preview">Explore Studio</string>
+    <string name="action_export">Export</string>
+    <string name="action_share">Share</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_done">Done</string>
+    <string name="action_reset">Reset</string>
+    <string name="label_recent_projects">Recent Projects</string>
+    <string name="label_exported_videos">Exported Videos</string>
+    <string name="empty_projects_title">No projects yet</string>
+    <string name="empty_projects_tip">Import a video from your gallery to start editing with CineForge Studio.</string>
+    <string name="tab_edit">Edit</string>
+    <string name="tab_audio">Audio</string>
+    <string name="tab_filters">Filters</string>
+    <string name="tab_effects">FX</string>
+    <string name="tab_brand">Brand</string>
+    <string name="cd_app_logo">CineForge studio logo</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_play_pause">Play or pause preview</string>
+    <string name="cd_mute_toggle">Toggle mute</string>
+    <string name="cd_rotate">Rotate video 90 degrees</string>
+    <string name="cd_import_logo">Import custom brand logo</string>
+    <string name="cd_import_music">Import background music track</string>
+    <string name="cd_export_video">Open export settings</string>
+    <string name="cd_preview_surface">Video editing preview canvas</string>
+    <string name="default_watermark_text">Made with CineForge</string>
+</resources>

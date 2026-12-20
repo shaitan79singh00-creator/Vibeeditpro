@@ -1,0 +1,6 @@
+{
+  "name": "CineForge",
+  "description": "Pro mobile video editor with voice and audio volume controls, cinematic filters, visual effects, transitions, custom logo watermarking, and multi-resolution export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
